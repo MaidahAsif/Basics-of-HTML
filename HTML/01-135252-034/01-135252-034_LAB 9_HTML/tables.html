@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Table</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-default">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <a class="navbar-brand" href="#">My Website</a>
+            </div>
+            <ul class="nav navbar-nav">
+                <li class="active"><a href="#">Home</a></li>
+                <li><a href="Index.html">Index</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="tables.html">Tables</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <body>
+            <h2>Student Information</h2>
+
+            <table class="table table-bordered">
+                <thead>
+                    <th>Name</th>
+                    <th>Roll Number</th>
+                    <th>Department</th>
+                </thead>
+                <tr>
+                    <td>Ali</td>
+                    <td>23</td>
+                    <td>BS IT</td>
+                </tr>
+                <tr>
+                    <td>Sana</td>
+                    <td>17</td>
+                    <td>BS IT</td>
+                </tr>
+            </table>
+            <h2>Marks Sheet</h2>
+            <table class="table table-bordered">
+                <tr>
+                    <th>Subject</th>
+                    <th>Internal</th>
+                    <th>External</th>
+                    <th>Total</th>
+                    <th>Grade</th>
+                </tr>
+                <tr>
+                    <td>English</td>
+                    <td>20</td>
+                    <td>65</td>
+                    <td>85</td>
+                    <td>A</td>
+                </tr>
+                <td>Maths</td>
+                <td>15</td>
+                <td>60</td>
+                <td>75</td>
+                <td>B</td>
+                </tr>
+                <td>Urdu</td>
+                <td>15</td>
+                <td>80</td>
+                <td>95</td>
+                <td>A+</td>
+                </tr>
+                <tr class="danger">
+                <td>Science</td>
+                <td>15</td>
+                <td>5</td>
+                <td>20</td>
+                <td>F</td>
+                </tr>
+                <td>History</td>
+                <td>15</td>
+                <td>85</td>
+                <td>100</td>
+                <td>A+</td>
+                </tr>
+            </table>
+            <h2>Class Timetable</h2>
+            <table class="table table-bordered">
+                <tr>
+                    <th>Day</th>
+                    <th colspan="2">Subjects</th>
+                </tr>
+                <tr>
+                    <td>Monday</td>
+                    <td>Applied Physics</td>
+                    <td>Discrete Maths</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Discrete Math</td>
+                    <td>Computer Programming</td>
+                    <td>Applied Physics Lab</td>
+                </tr>
+                <tr>
+                    <td rowspan="2">Wednesday</td>
+                    <td>ICT</td>
+                    <td>Tajweed</td>
+                    <td>Computer Programming Lab</td>
+                </tr>
+                <td colspan="2">Arts</td>
+                <td>Ethics</td>
+                <tr>
+                    <td>Thursday</td>
+                    <td colspan="3">Games</td>
+                </tr>
+            </table>
+            <h2>Student Marks</h2>
+             <table class="table table-bordered">
+                <tr>
+                    <th rowspan="2">Name</th>
+                    <th colspan="2">Marks</th>
+                </tr>
+                <tr>
+                    <th>Math</th>
+                    <th>English</th>
+                </tr>
+                <tr>
+                    <td>Ali</td>
+                    <td>85</td>
+                    <td>90</td>
+                </tr>
+                <tr>
+                    <tr class="danger">
+                    <td>Sara</td>
+                    <td colspan="2">Absent</td>
+                </tr>
+            </table>
+            </head>
+        </body>
+    </div>
+</html>
